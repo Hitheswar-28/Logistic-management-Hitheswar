@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistics Management System</title>
+    <!-- Modern Typography: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Core Styling -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fa-solid fa-truck-fast logo-icon"></i>
+                <h2>LMS<span class="pulse-dot"></span></h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-target="dashboard"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+                <a href="#" class="nav-item" data-target="customers"><i class="fa-solid fa-users"></i> Customers</a>
+                <a href="#" class="nav-item" data-target="orders"><i class="fa-solid fa-box-open"></i> Orders</a>
+                <a href="#" class="nav-item" data-target="warehouses"><i class="fa-solid fa-warehouse"></i> Warehouses</a>
+                <a href="#" class="nav-item" data-target="goods"><i class="fa-solid fa-boxes-stacked"></i> Goods</a>
+                <a href="#" class="nav-item" data-target="vehicles"><i class="fa-solid fa-truck"></i> Vehicles</a>
+                <a href="#" class="nav-item" data-target="drivers"><i class="fa-solid fa-id-card"></i> Drivers</a>
+                <a href="#" class="nav-item" data-target="shipments"><i class="fa-solid fa-plane-departure"></i> Shipments</a>
+                <a href="#" class="nav-item" data-target="payments"><i class="fa-solid fa-credit-card"></i> Payments</a>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="theme-toggle" class="btn-icon" title="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="header-left">
+                    <h1 id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-right" id="header-actions">
+                    <!-- Dynamic Action Buttons (e.g., Add New) will be injected here -->
+                </div>
+            </header>
+
+            <!-- Dynamic Pages Container -->
+            <div class="page-container" id="page-container">
+                <!-- Pages get injected here by JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Generic Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal glass-panel" id="primary-modal">
+            <div class="modal-header">
+                <h3 id="modal-title">FormTitle</h3>
+                <button class="close-btn" id="modal-close"><i class="fa-solid fa-times"></i></button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Form fields injected here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="modal-cancel">Cancel</button>
+                <button class="btn btn-primary glow" id="modal-save">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Application Logic -->
+    <script src="/js/app.js"></script>
+    <script src="/js/modules/customers.js"></script>
+    <script src="/js/modules/orders.js"></script>
+    <script src="/js/modules/warehouses.js"></script>
+    <script src="/js/modules/goods.js"></script>
+    <script src="/js/modules/vehicles.js"></script>
+    <script src="/js/modules/drivers.js"></script>
+    <script src="/js/modules/shipments.js"></script>
+    <script src="/js/modules/payments.js"></script>
+</body>
+</html>
